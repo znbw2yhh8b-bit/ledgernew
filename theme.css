@@ -1,0 +1,28 @@
+/* Charbel Ledger design system — neutral, precise, system-native. */
+:root {
+  color-scheme: light;
+  --bg:#ffffff; --card:#ffffff; --surface-2:#f3f4f6;
+  --ink:#111418; --ink-2:#3d444d; --muted:#59626d; --ink-3:#7a838e;
+  --line:#e2e5e9; --line-2:#c9ced5; --field:#c9ced5;
+  --accent:#2643c4; --accent-fill:#2643c4; --accent-ink:#fff; --accent-soft:#e8ecfb; --accent-edge:#d7def8;
+  --good:#17653a; --good-soft:#e3f2e8; --bad:#b3261e; --bad-soft:#fbe6e3; --warn:#8a5600; --warn-soft:#f8eed7;
+  --blue-800:#17328f; --blue-700:#2643c4; --blue-500:#526bd1; --blue-400:#8094e8; --blue-300:#b8c4f3; --blue-100:#dce3fb; --blue-50:#eef1fc;
+  --slate-900:#111418; --slate-700:#3d444d; --slate-600:#59626d; --slate-500:#7a838e; --slate-400:#aab1ba; --slate-300:#c9ced5; --slate-200:#e2e5e9; --slate-100:#f3f4f6; --slate-50:#fafbfc; --white:#fff;
+  --green-700:#17653a; --green-400:#4aa978; --green-50:#e3f2e8; --red-700:#b3261e; --red-400:#d66b64; --red-50:#fbe6e3; --amber-800:#8a5600; --amber-600:#b07a1b; --amber-400:#d7a33e; --amber-50:#f8eed7;
+  --nav-bg:#ffffff; --nav-ink:#69727d; --nav-ink-on:#172033; --nav-hover:#f5f6f8; --nav-on:#eef1fc; --nav-mark:#2643c4;
+  --s1:#2643c4; --s2:#8fa0e9; --s3:#7a838e; --s4:#c9ced5; --s5:#17328f; --t0:#17328f; --t1:#2643c4; --t2:#526bd1; --t3:#b8c4f3; --t4:#c9ced5; --grid:#eceef1; --axis:#c4c9d0; --chart-cost:#aab1ba;
+  --f-ui:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',system-ui,sans-serif;
+  --fs-mobile-title:26px; --fs-nav-small:9px; --fs-micro:11px; --fs-cap:12px; --fs-1:13px; --fs-2:15px; --fs-3:17px; --fs-4:22px; --fs-title:30px; --fs-hero:clamp(38px,5.4vw,58px);
+  --fw-reg:400; --fw-med:500; --fw-semi:600; --fw-bold:700; --lh-tight:1.12; --lh-body:1.48; --track-tight:-.035em; --track-label:.055em;
+  --sp-hair:2px; --sp-1:4px; --sp-1h:6px; --sp-2:8px; --sp-2h:10px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:72px;
+  --r-bar:3px; --r-xs:6px; --r-ctl:9px; --r-card:14px; --r-full:999px; --r-round:50%; --bw:1px; --bw-2:2px;
+  --sh-card:0 1px 2px rgba(17,20,24,.035); --sh-pop:0 18px 54px rgba(17,20,24,.18); --dur:160ms;
+  --tap:44px; --tap-sm:38px; --row-h:44px; --bar-h:8px; --bar-h-lg:12px; --dot:8px; --check:18px;
+  --side-w:224px; --top-h:58px; --tabbar-h:66px; --content-w:1120px;
+  --u-1:1px; --u-2:2px; --u-3:3px; --u-4:4px; --u-5:5px; --u-6:6px; --u-7:7px; --u-8:8px; --u-9:9px; --u-10:10px; --u-11:11px; --u-12:12px; --u-13:13px; --u-14:14px; --u-15:15px; --u-16:16px; --u-17:17px; --u-18:18px; --u-19:19px; --u-20:20px; --u-21:21px; --u-22:22px; --u-23:23px; --u-24:24px; --u-25:25px; --u-30:30px; --u-32:32px; --u-36:36px; --u-38:38px; --u-40:40px; --u-42:42px; --u-48:48px; --u-125:125px; --u-155:155px; --u-160:160px; --u-180:180px; --u-210:210px; --u-250:250px; --u-290:290px; --u-620:620px; --u-700:700px; --u-850:850px;
+  --track-value:-.045em; --track-table:.045em; --track-label-wide:.075em; --track-eyebrow:.12em; --track-brand:.1em;
+  --scrim:rgba(17,20,24,.34); --toast-bg:#20242a; --toast-ink:#fff; --toast-acc:#b8c4f3; --seg-bg:#f3f4f6; --seg-on:#fff;
+  --rule-total:1px solid var(--ink-2); --rule-grand:3px double var(--ink-2); --hdr:0px;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#101215;--card:#171a1f;--surface-2:#20242a;--ink:#eceef1;--ink-2:#c2c8d0;--muted:#98a1ac;--ink-3:#7d8792;--line:#2a2f36;--line-2:#3a414a;--field:#414954;--accent:#93a6ff;--accent-fill:#526bd1;--accent-ink:#fff;--accent-soft:#222a4a;--accent-edge:#303c68;--good:#5cc98c;--good-soft:#15301f;--bad:#f2867b;--bad-soft:#3b1c18;--warn:#f0b44c;--warn-soft:#382b12;--nav-bg:#14171c;--nav-ink:#aab1ba;--nav-ink-on:#f5f6f8;--nav-hover:#20242a;--nav-on:#242b3c;--nav-mark:#93a6ff;--s1:#93a6ff;--s2:#5a6cc0;--s3:#98a1ac;--s4:#5d6672;--s5:#dfe4ff;--grid:#242930;--axis:#3a414a;--scrim:rgba(0,0,0,.58);--toast-bg:#f3f4f6;--toast-ink:#111418;--sh-card:none;--sh-pop:0 18px 54px rgba(0,0,0,.5)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101215;--card:#171a1f;--surface-2:#20242a;--ink:#eceef1;--ink-2:#c2c8d0;--muted:#98a1ac;--ink-3:#7d8792;--line:#2a2f36;--line-2:#3a414a;--field:#414954;--accent:#93a6ff;--accent-fill:#526bd1;--accent-ink:#fff;--accent-soft:#222a4a;--accent-edge:#303c68;--good:#5cc98c;--good-soft:#15301f;--bad:#f2867b;--bad-soft:#3b1c18;--warn:#f0b44c;--warn-soft:#382b12;--nav-bg:#14171c;--nav-ink:#aab1ba;--nav-ink-on:#f5f6f8;--nav-hover:#20242a;--nav-on:#242b3c;--nav-mark:#93a6ff;--s1:#93a6ff;--s2:#5a6cc0;--s3:#98a1ac;--s4:#5d6672;--s5:#dfe4ff;--grid:#242930;--axis:#3a414a;--scrim:rgba(0,0,0,.58);--toast-bg:#f3f4f6;--toast-ink:#111418;--sh-card:none;--sh-pop:0 18px 54px rgba(0,0,0,.5)}

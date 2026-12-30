@@ -1,0 +1,5 @@
+Charbel Ledger v1.1.1 — flat package
+
+All files are at the ZIP root. Extract every file into the same folder and serve that folder as a static website (or open it through a local static server). Do not move icon.svg or migration-data.js into subfolders: the app references them from the root.
+
+The source modules and automated test suite remain in the project source tree; this flat release contains the complete runnable app, migration seed, and supporting documentation.
